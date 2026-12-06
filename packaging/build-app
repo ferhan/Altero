@@ -12,6 +12,7 @@
 #   Altero.app/Contents/MacOS/Altero                    widget host (Swift)
 #   Altero.app/Contents/PlugIns/AlteroWidgetExtension.appex
 #   Altero.app/Contents/Helpers/AlteroEngine.app        PyInstaller, arm64
+#   Altero.app/Contents/Resources/LICENSE, THIRD_PARTY_NOTICES.md
 #
 # Signing identity, first match wins: $ALTERO_SIGN_IDENTITY (a name, a SHA-1,
 # or "-" for ad-hoc); a "Developer ID Application" identity (for
@@ -201,6 +202,11 @@ ENGINE="$ENGINE_APP/Contents/MacOS/altero"
 ditto "$BUILD/Altero.xcarchive/Products/Applications/Altero.app" "$APP"
 mkdir -p "$APP/Contents/Helpers"
 ditto "$BUILD/engine-dist/AlteroEngine.app" "$ENGINE_APP"
+
+# The MIT notices (Altero's own, and claude-swap's it is built on) ship with
+# the app; before signing, so the seal covers them.
+mkdir -p "$APP/Contents/Resources"
+cp "$REPO/LICENSE" "$REPO/THIRD_PARTY_NOTICES.md" "$APP/Contents/Resources/"
 
 # xcodebuild registers what it builds with LaunchServices, and a second
 # registered copy of the widget extension can take the widget away from the

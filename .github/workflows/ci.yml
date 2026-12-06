@@ -75,6 +75,12 @@ jobs:
       - name: Build sdist and wheel
         run: uv build
 
+      - name: Check the licence notices ship in both archives
+        run: |
+          unzip -l dist/*.whl | grep -q 'dist-info/licenses/LICENSE'
+          unzip -l dist/*.whl | grep -q 'dist-info/licenses/THIRD_PARTY_NOTICES.md'
+          tar tzf dist/*.tar.gz | grep -q 'THIRD_PARTY_NOTICES.md'
+
       - name: Check distributions with twine
         run: uv run --with twine twine check dist/*
 

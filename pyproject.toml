@@ -15,6 +15,7 @@ dependencies = [
 ]
 authors = [{name = "Full Context Labs"}]
 license = {text = "MIT"}
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
 keywords = ["claude", "claude-code", "account-switcher", "cli"]
 classifiers = [
     "Development Status :: 3 - Alpha",

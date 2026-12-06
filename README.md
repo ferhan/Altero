@@ -220,6 +220,6 @@ It removes the data directory and the stored credentials, and does not touch you
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT licensed, copyright Full Context Labs. See [LICENSE](LICENSE). Altero is built on [claude-swap](https://github.com/realiti4/claude-swap) by Onur Cetinkol, see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 Altero is not affiliated with, endorsed by or sponsored by Anthropic. Claude and Claude Code are trademarks of Anthropic.

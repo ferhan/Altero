@@ -1,6 +1,6 @@
 # Third-party notices
 
-Altero is copyright Full Context Labs and licensed under the MIT License (see `LICENSE`). Portions of it derive from the following MIT-licensed project.
+Altero is copyright Full Context Labs and licensed under the MIT License (see `LICENSE`). Altero is built on the following MIT-licensed project.
 
 ## claude-swap
 

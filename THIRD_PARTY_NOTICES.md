@@ -6,13 +6,12 @@ Altero is copyright Full Context Labs and licensed under the MIT License (see `L
 
 Upstream: https://github.com/realiti4/claude-swap
 
-Altero paths copied or adapted from it:
+Adapted from it (checked against upstream commit 9aa6d02, renamed claude_swap and cswap to altero):
 
-- `src/altero/` except `bundle.py` (adapted from `src/claude_swap/`; includes `tui/altero.tcss` from `tui/cswap.tcss`)
-- `tests/` except `test_bundle.py` (adapted from upstream `tests/`, including `tests/fixtures/`)
-- `ARCHITECTURE.md` and `TESTING.md` (adapted)
-- `pyproject.toml` and `.github/workflows/publish.yml` (partly adapted)
-- `widget/` Swift sources (adapted; the widget was reworked, so least certain)
+- the modules under `src/altero/` and the tests under `tests/` (with their fixtures `sample_config.json` and the stylesheet `tui/altero.tcss`) that have a counterpart in upstream's `src/claude_swap/` and `tests/`
+- `pyproject.toml` and `.github/workflows/publish.yml`
+
+Written for Altero, not derived: the macOS widget (`widget/`), `packaging/`, `bundle.py`, `snapshot_json.py`, `state_watch.py`, `usage_history.py`, `widget_requests.py` and their tests, `ARCHITECTURE.md`, `TESTING.md`, and the CI workflow.
 
 The original licence, reproduced as required:
 

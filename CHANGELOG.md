@@ -6,6 +6,36 @@ follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-08
+
+### Added
+
+- Altero.app installs with Homebrew: `brew install ferhan/tap/altero`, upgrade
+  with `brew upgrade --cask altero`. The cask is updated on each release
+  ([#18](https://github.com/ferhan/Altero/pull/18),
+  [#22](https://github.com/ferhan/Altero/pull/22)).
+- The README documents uninstalling for Homebrew, the DMG and uv or pipx, and
+  removing your data
+  ([#19](https://github.com/ferhan/Altero/pull/19),
+  [#20](https://github.com/ferhan/Altero/pull/20)).
+- PyPI artifacts carry build provenance attestations
+  ([#21](https://github.com/ferhan/Altero/pull/21)).
+- Licence attribution: `THIRD_PARTY_NOTICES.md` credits claude-swap, the MIT
+  project Altero is adapted from, and reproduces its licence. `LICENSE` and
+  the notices ship in Altero.app (`Contents/Resources`) and, via
+  `license-files`, in the PyPI sdist and wheel
+  ([#34](https://github.com/ferhan/Altero/pull/34)).
+
+### Changed
+
+- The repository moved to `ferhan/Altero`: the update check for Altero.app
+  reads releases from `api.github.com/repos/ferhan/Altero`, the "download the
+  new Altero.app" hint links `github.com/ferhan/Altero/releases/latest`, and
+  the PyPI project URLs and README links point there too
+  ([#28](https://github.com/ferhan/Altero/pull/28)).
+- Updated the `truststore` dependency from 0.10.4 to 0.10.5
+  ([#27](https://github.com/ferhan/Altero/pull/27)).
+
 ## [0.1.3] - 2026-10-02
 
 ### Fixed

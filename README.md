@@ -30,7 +30,7 @@ On macOS the auto-switch engine runs as a per-user LaunchAgent that the TUI and 
 
 One app with everything: the CLI, the TUI, the menu bar, the background engine and the widget. Apple silicon, macOS 14 or later.
 
-With [Homebrew](https://brew.sh), `brew install ferhan/tap/altero` installs the app and puts `altero` on your PATH. Upgrade with `brew upgrade --cask altero`. Otherwise:
+With [Homebrew](https://brew.sh), `brew install ferhan/tap/altero` installs the app and puts `altero` on your PATH. If Homebrew refuses to load the cask from an untrusted tap, run `brew trust ferhan/tap` first. Upgrade with `brew upgrade --cask altero`. Otherwise:
 
 1. Download `Altero-<version>.dmg` from [Releases](https://github.com/ferhan/Altero/releases/latest).
 2. Open it and drag **Altero** into **Applications**.

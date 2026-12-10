@@ -6,6 +6,14 @@ follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.5] - 2026-12-10
+
+### Changed
+
+- The README's Homebrew install line says to run `brew trust ferhan/tap` first
+  when Homebrew refuses to load the cask from an untrusted tap
+  ([#37](https://github.com/ferhan/Altero/pull/37)).
+
 ## [0.1.4] - 2026-12-08
 
 ### Added
